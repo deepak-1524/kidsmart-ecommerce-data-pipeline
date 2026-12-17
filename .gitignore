@@ -1,4 +1,35 @@
+# Environment variables
 .env
-node_modules/
+.env.*
+!.env.example
+**/.env
+
+# Python
+__pycache__/
+*.py[cod]
 .venv/
+venv/
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+coverage/
+
+# Airflow
 airflow/include/data/
+airflow/.astro/
+airflow/airflow_settings.yaml
+airflow/logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
