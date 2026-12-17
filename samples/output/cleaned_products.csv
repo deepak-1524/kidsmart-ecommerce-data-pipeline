@@ -1,0 +1,9 @@
+product_id,name,category,price,discount,stock
+1,Spinning Top,Toys,149,0,6
+4,Abacus,Educational Toys,280,0,9
+7,Baby Walker,Baby Products,950,0,12
+22,Sneakers,Kids Footwear,780,0,27
+25,Ludo,Board Games,320,0,30
+34,Racing Car,Remote-Controlled Cars,1250,0,9
+40,Block Set,Building Blocks,600,0,15
+46,Story Collection,Children's Books,210,0,21

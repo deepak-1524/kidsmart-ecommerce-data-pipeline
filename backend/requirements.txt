@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy>=2
+psycopg[binary]
+pyjwt
+httpx
+pytest
+kafka-python>=2.2
+pandas
+openpyxl

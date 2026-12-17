@@ -1,0 +1,3 @@
+event_id,item
+TEST-1-00073,"{""product_id"": 1, ""product_name"": ""Bad"", ""category"": ""Toys"", ""quantity"": -2, ""unit_price"": 10.0}"
+TEST-1-00074,"{""product_id"": 1, ""product_name"": ""Bad"", ""category"": ""Toys"", ""quantity"": 1, ""unit_price"": ""abc""}"
